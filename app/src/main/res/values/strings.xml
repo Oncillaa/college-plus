@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Колледж+</string>
+    <color name="icon_bg">#171817</color>
+    <style name="CollegeThemeBase" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#171817</item>
+        <item name="android:colorAccent">#FFBA85</item>
+        <item name="android:statusBarColor">#171817</item>
+        <item name="android:navigationBarColor">#171817</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="CollegeTheme" parent="CollegeThemeBase"/>
+</resources>

@@ -1,0 +1,1 @@
+package android.content; public class Context {public java.io.File d;public final ContentResolver resolver=new ContentResolver(); public java.io.File getNoBackupFilesDir(){return d;}public ContentResolver getContentResolver(){return resolver;}}

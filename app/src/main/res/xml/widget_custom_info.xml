@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="228dp" android:minHeight="178dp"
+    android:minResizeWidth="148dp" android:minResizeHeight="86dp"
+    android:targetCellWidth="4" android:targetCellHeight="3"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/custom_widget_host"
+    android:previewImage="@drawable/custom_widget_preview"
+    android:configure="com.toha.college.WidgetStudioActivity"
+    android:widgetFeatures="reconfigurable"
+    android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen" />

@@ -1,0 +1,16 @@
+Колледж+ — сторонние компоненты
+Распознавание выполняется на устройстве с использованием Tesseract4Android 4.9.0,
+Tesseract OCR, Leptonica, libpng и JPEG-библиотеки Independent JPEG Group.
+This software is based in part on the work of the Independent JPEG Group.
+Русская и английская языковые модели: проект tesseract-ocr/tessdata_fast.
+Исходный код обёртки и вложенных библиотек: https://github.com/adaptech-cz/Tesseract4Android/tree/4.9.0
+Модели: https://github.com/tesseract-ocr/tessdata_fast
+Тексты лицензий поставлены в assets/licenses приложения и в архиве проекта.
+
+Локальное создание ответов: llama.cpp b6124, ggml-org (MIT), с CPU-бэкендом ggml; без удалённого API.
+Исходный код: https://github.com/ggml-org/llama.cpp/tree/002cb1bb3345967fbe0fa7766c2d94c2da31ef45
+Тексты уведомлений для среды исполнения Android NDK r28c и библиотеки llama.cpp вложены сюда.
+
+Локальный CPU-инференс: ggml-org/llama.cpp b6124 (commit 002cb1bb3345967fbe0fa7766c2d94c2da31ef45), MIT. Исходники: https://github.com/ggml-org/llama.cpp/tree/002cb1bb3345967fbe0fa7766c2d94c2da31ef45
+Сборка использует Android NDK r28c, в т.ч. статическую библиотеку C++ (см. android-ndk-NOTICE*.txt).
+Выбираемые пользователем веса Qwen2.5 Instruct GGUF принадлежат авторам моделей; не входят в APK. Условия и источники: QWEN_MODELS.txt.

@@ -1,0 +1,6 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="190dp" android:minHeight="96dp"
+    android:minResizeWidth="170dp" android:minResizeHeight="86dp"
+    android:updatePeriodMillis="1800000" android:initialLayout="@layout/widget_card"
+    android:previewImage="@drawable/widget_preview_lessons"
+    android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"/>

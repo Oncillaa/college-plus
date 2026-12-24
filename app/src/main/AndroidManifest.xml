@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Reads only public model weights; study inputs and generation stay on-device. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_college"
+        android:roundIcon="@mipmap/ic_college" android:theme="@style/CollegeTheme"
+        android:allowBackup="false" android:extractNativeLibs="true" android:supportsRtl="true" android:usesCleartextTraffic="false">
+        <activity android:name="com.toha.college.MainActivity" android:exported="true" android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <activity android:name="com.toha.college.SearchActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.toha.college.FocusActivity" android:exported="false"/>
+        <activity android:name="com.toha.college.ExamPlannerActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <receiver android:name="com.toha.college.FocusReceiver" android:exported="false"/>
+        <activity android:name="com.toha.college.GradeReportsActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.toha.college.WidgetStudioActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/></intent-filter>
+        </activity>
+        <activity android:name="com.toha.college.BackupActivity" android:exported="false"/>
+        <activity android:name="com.toha.college.AiActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.toha.college.LectureActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.toha.college.StudyActivity" android:exported="false"/>
+        <activity android:name="com.toha.college.ScanActivity" android:exported="false"/>
+        <provider android:name="com.toha.college.ScanPhotoProvider" android:authorities="${applicationId}.scanphoto"
+            android:exported="false" android:grantUriPermissions="true"/>
+        <receiver android:name="com.toha.college.ReminderReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.toha.college.CollegeWidgets$Lessons" android:label="Ближайшая пара" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="android.intent.action.DATE_CHANGED"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_lessons_info"/>
+        </receiver>
+        <receiver android:name="com.toha.college.CollegeWidgets$Deadlines" android:label="Дедлайны" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_deadlines_info"/>
+        </receiver>
+        <receiver android:name="com.toha.college.CollegeWidgets$Countdown" android:label="Таймер пары" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="android.intent.action.DATE_CHANGED"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_countdown_info"/>
+        </receiver>
+        <receiver android:name="com.toha.college.CustomWidgetProvider" android:label="Мой виджет" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="android.intent.action.DATE_CHANGED"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_custom_info"/>
+        </receiver>
+    </application>
+</manifest>
