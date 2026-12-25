@@ -1,4 +1,4 @@
-![Колледж+](docs/header.svg)
+![Колледж+ / College Plus — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 # Колледж+
 
