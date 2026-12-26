@@ -3,18 +3,18 @@
     android:id="@+id/custom_widget_cell" android:layout_width="match_parent" android:layout_height="wrap_content"
     android:orientation="vertical" android:paddingTop="3dp" android:paddingBottom="3dp">
     <TextView android:id="@+id/custom_widget_rule" android:layout_width="match_parent" android:layout_height="1dp"
-        android:background="#4A4B45" android:importantForAccessibility="no"/>
+        android:background="#344B5A" android:importantForAccessibility="no"/>
     <TextView android:id="@+id/custom_widget_label" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:layout_marginTop="2dp" android:singleLine="true" android:ellipsize="end" android:textSize="10sp"
-        android:fontFamily="sans-serif-condensed" android:textColor="#FFBA85" android:includeFontPadding="false"/>
+        android:fontFamily="sans-serif-condensed" android:textColor="#A4D6E0" android:includeFontPadding="false"/>
     <TextView android:id="@+id/custom_widget_value" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:singleLine="true" android:ellipsize="end" android:fontFamily="serif"
-        android:textColor="#F8F2E7" android:textSize="15sp" android:includeFontPadding="false"/>
+        android:singleLine="true" android:ellipsize="end" android:fontFamily="sans-serif-medium"
+        android:textColor="#EDF4F5" android:textSize="15sp" android:includeFontPadding="false"/>
     <Chronometer android:id="@+id/custom_widget_clock" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:singleLine="true" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum"
-        android:textColor="#F8F2E7" android:textSize="15sp" android:includeFontPadding="false" android:countDown="true" android:visibility="gone"/>
+        android:textColor="#EDF4F5" android:textSize="15sp" android:includeFontPadding="false" android:countDown="true" android:visibility="gone"/>
     <TextView android:id="@+id/custom_widget_detail" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:singleLine="true" android:ellipsize="end" android:textSize="10sp" android:textColor="#BFBEB1"
+        android:singleLine="true" android:ellipsize="end" android:textSize="10sp" android:textColor="#BBCBD1"
         android:includeFontPadding="false" android:visibility="gone"/>
     <ProgressBar android:id="@+id/custom_widget_meter" style="?android:attr/progressBarStyleHorizontal"
         android:layout_width="match_parent" android:layout_height="3dp" android:max="100"

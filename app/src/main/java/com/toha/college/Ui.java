@@ -54,15 +54,14 @@ public final class Ui {
         int tint=darkInk?0x3622211e:0x30ffffff;
         return new RippleDrawable(ColorStateList.valueOf(tint),bg(c,fill,radius),bg(c,Color.WHITE,radius));
     }
-    private static final Typeface DISPLAY=Typeface.create("serif",Typeface.NORMAL);
     private static final Typeface BODY=Typeface.create("sans-serif",Typeface.NORMAL);
     private static final Typeface MEDIUM=Typeface.create("sans-serif-medium",Typeface.NORMAL);
     private static final Typeface MONO=Typeface.create("monospace",Typeface.NORMAL);
     public static TextView txt(Context c,String s,float size,int color,boolean bold){
         TextView t=new TextView(c);t.setText(s);t.setTextSize(size);t.setTextColor(color);
         boolean display=bold&&size>=25f;
-        t.setTypeface(display?DISPLAY:bold?MEDIUM:BODY);
-        if(display)t.setLetterSpacing(-.018f);
+        t.setTypeface(bold?MEDIUM:BODY);
+        if(display)t.setLetterSpacing(-.026f);
         t.setIncludeFontPadding(false);return t;
     }
     public static LinearLayout col(Context c){LinearLayout l=new LinearLayout(c);l.setOrientation(LinearLayout.VERTICAL);return l;}
@@ -72,11 +71,12 @@ public final class Ui {
     public static void hgap(LinearLayout p,int w){p.addView(new View(p.getContext()),new LinearLayout.LayoutParams(dp(p.getContext(),w),1));}
     public static LinearLayout card(Context c,int fill){
         boolean compact=ThemePrefs.compact(c);
-        LinearLayout box=col(c);GradientDrawable plate=bg(c,fill,compact?12:16);
+        LinearLayout box=col(c);GradientDrawable plate=bg(c,fill,compact?10:14);
+        if(fill==SURFACE||fill==SURFACE2)plate.setStroke(dp(c,1),LINE);
         box.setBackground(plate);pad(box,compact?13:18,compact?10:17);return box;
     }
     public static TextView overline(Context c,String s,int color){
-        TextView t=txt(c,s,11,color,false);t.setTypeface(MONO);t.setLetterSpacing(.075f);return t;
+        TextView t=txt(c,s,12,color,false);t.setTypeface(MONO);t.setLetterSpacing(.055f);return t;
     }
     private static final PathInterpolator EASE_OUT=new PathInterpolator(.20f,.75f,.15f,1f);
     // Small, well-damped overshoot during travel only. Alpha is bounded independently.

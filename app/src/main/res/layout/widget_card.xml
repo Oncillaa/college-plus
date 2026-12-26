@@ -14,27 +14,27 @@
             android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="6dp"
             android:ellipsize="end" android:singleLine="true" android:text="КОЛЛЕДЖ"
             android:fontFamily="sans-serif-condensed" android:includeFontPadding="false"
-            android:letterSpacing=".07" android:textColor="#FFBA85" android:textSize="10sp"/>
+            android:letterSpacing=".07" android:textColor="#A4D6E0" android:textSize="10sp"/>
         <TextView android:id="@+id/widget_tag" android:layout_width="wrap_content"
             android:layout_height="wrap_content" android:layout_marginStart="4dp"
             android:background="@drawable/widget_chip" android:paddingStart="6dp" android:paddingEnd="6dp"
             android:paddingTop="3dp" android:paddingBottom="3dp" android:includeFontPadding="false"
-            android:fontFamily="sans-serif-medium" android:textColor="#FFBA85" android:textSize="10sp"
+            android:fontFamily="sans-serif-medium" android:textColor="#A4D6E0" android:textSize="10sp"
             android:singleLine="true"/>
     </LinearLayout>
     <TextView android:id="@+id/widget_rule" android:layout_width="match_parent" android:layout_height="1dp"
-        android:layout_marginTop="4dp" android:importantForAccessibility="no" android:background="#4A4B45"/>
+        android:layout_marginTop="4dp" android:importantForAccessibility="no" android:background="#344B5A"/>
     <TextView android:id="@+id/widget_title" android:layout_width="match_parent"
         android:layout_height="wrap_content" android:layout_marginTop="4dp"
-        android:fontFamily="serif" android:ellipsize="end" android:maxLines="1"
-        android:includeFontPadding="false" android:textColor="#F8F2E7"
+        android:fontFamily="sans-serif-medium" android:ellipsize="end" android:maxLines="1"
+        android:includeFontPadding="false" android:textColor="#EDF4F5"
         android:textSize="19sp" android:text="Загрузка…"/>
     <TextView android:id="@+id/widget_meta" android:layout_width="match_parent"
         android:layout_height="wrap_content" android:layout_marginTop="3dp"
         android:includeFontPadding="false" android:ellipsize="end" android:maxLines="1"
-        android:textColor="#BFBEB1" android:textSize="12sp"/>
+        android:textColor="#BBCBD1" android:textSize="12sp"/>
     <TextView android:id="@+id/widget_more" android:layout_width="match_parent"
         android:layout_height="wrap_content" android:layout_marginTop="8dp"
         android:includeFontPadding="false" android:ellipsize="end" android:maxLines="1"
-        android:textColor="#BFBEB1" android:textSize="11sp" android:visibility="gone"/>
+        android:textColor="#BBCBD1" android:textSize="11sp" android:visibility="gone"/>
 </LinearLayout>

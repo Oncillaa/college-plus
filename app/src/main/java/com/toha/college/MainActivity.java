@@ -232,7 +232,7 @@ public class MainActivity extends Activity {
         p.addView(r,new LinearLayout.LayoutParams(-1,Math.max(1,dp(this,1))));
     }
     private TextView display(String s,int size,int color){
-        TextView t=txt(this,s,size,color,false);t.setTypeface(Typeface.create("serif",Typeface.NORMAL));return t;
+        return txt(this,s,size,color,true);
     }
     private void heading(LinearLayout parent,String title,String right,Runnable go){
         LinearLayout row=row(this);row.addView(txt(this,title,20,INK,true),new LinearLayout.LayoutParams(0,-2,1));

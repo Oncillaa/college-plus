@@ -1,11 +1,11 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
     <!-- Original print-style open notebook, designed in the adaptive safe area. -->
-    <path android:fillColor="#FFC18D" android:pathData="M29,37Q42,33 52,41L52,71Q41,64 29,67Z"/>
-    <path android:fillColor="#F9F1DF" android:pathData="M56,41Q67,33 79,37L79,67Q67,64 56,71Z"/>
-    <path android:strokeColor="#5D3927" android:strokeWidth="1.7" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M35,45Q42,43 46,46M35,51Q41,49 46,52M62,46Q66,43 73,45M62,52Q66,49 73,51"/>
-    <path android:fillColor="#B9CC98" android:pathData="M41,36L46,36L46,59L43.5,56L41,59Z"/>
-    <path android:strokeColor="#FFC18D" android:strokeWidth="2.5" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M31,72Q43,69 52,75L56,75Q66,69 77,72"/>
-    <path android:fillColor="#171817" android:pathData="M66,66a9,9 0,1 0,18 0a9,9 0,1 0,-18 0"/>
-    <path android:strokeColor="#FFC18D" android:strokeWidth="2.7" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M75,61L75,71M70,66L80,66"/>
+    <path android:fillColor="#A4D6E0" android:pathData="M29,37Q42,33 52,41L52,71Q41,64 29,67Z"/>
+    <path android:fillColor="#EDF4F5" android:pathData="M56,41Q67,33 79,37L79,67Q67,64 56,71Z"/>
+    <path android:strokeColor="#183442" android:strokeWidth="1.7" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M35,45Q42,43 46,46M35,51Q41,49 46,52M62,46Q66,43 73,45M62,52Q66,49 73,51"/>
+    <path android:fillColor="#E8BC83" android:pathData="M41,36L46,36L46,59L43.5,56L41,59Z"/>
+    <path android:strokeColor="#A4D6E0" android:strokeWidth="2.5" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M31,72Q43,69 52,75L56,75Q66,69 77,72"/>
+    <path android:fillColor="#0A1119" android:pathData="M66,66a9,9 0,1 0,18 0a9,9 0,1 0,-18 0"/>
+    <path android:strokeColor="#A4D6E0" android:strokeWidth="2.7" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M75,61L75,71M70,66L80,66"/>
 </vector>

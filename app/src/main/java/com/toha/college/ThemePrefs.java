@@ -9,13 +9,13 @@ public final class ThemePrefs {
     public static final String[] NAMES={"Графит","Хвоя","Индиго","Вишня"};
     // Paper, layer, raised layer, accent, ink, soft ink, rule, companion, alert, accent ink.
     private static final int[][] PALETTES={
-        {0xff171817,0xff232424,0xff30312f,0xffffba85,0xfff8f2e7,0xffbfbeb1,0xff4a4b45,0xffc7d7a0,0xffffb0a2,0xff30241b},
+        {0xff0a1119,0xff0f1923,0xff152330,0xffa4d6e0,0xffedf4f5,0xffbbcbd1,0xff344b5a,0xffe8bc83,0xffffb0a2,0xff0a1720},
         {0xff121c19,0xff1a2924,0xff283a32,0xffbadb92,0xffeef3e7,0xffb7c8b7,0xff43594c,0xfff3cf86,0xffffbba5,0xff202d1e},
         {0xff191b2b,0xff24283d,0xff31364e,0xffb4c5ff,0xfff4f2ff,0xffc1c2d7,0xff4a506c,0xffebc591,0xffffb9ad,0xff202943},
         {0xff21191e,0xff30232c,0xff40303b,0xfff3acc4,0xfffff1f3,0xffcfbabe,0xff604957,0xffacd9c3,0xffffc395,0xff35232e}
     };
-    /** Keep the 1.6 action APIs. Every theme uses its original high-contrast accent/ink pair.
-     *  Never overwrite a palette selection on launch: index 0 itself is the requested Graphite again. */
+    /** Keep the 1.6 action APIs. Each theme has a high-contrast accent/ink pair.
+     *  Never overwrite a palette selection on launch: index 0 remains Graphite. */
     public static int primary(int theme){return PALETTES[valid(theme)][3];}
     public static int primaryInk(int theme){return PALETTES[valid(theme)][9];}
     public static final String DEFAULT_GROUP="Демо";

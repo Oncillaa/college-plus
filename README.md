@@ -1,4 +1,4 @@
-![Колледж+ / College Plus — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![Колледж+ · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # Колледж+
 

@@ -7,13 +7,13 @@
         android:gravity="center_vertical" android:orientation="horizontal">
         <TextView android:id="@+id/custom_widget_name" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
             android:singleLine="true" android:ellipsize="end" android:fontFamily="sans-serif-medium"
-            android:includeFontPadding="false" android:textColor="#F8F2E7" android:textSize="13sp" android:text="Мой виджет"/>
+            android:includeFontPadding="false" android:textColor="#EDF4F5" android:textSize="13sp" android:text="Мой виджет"/>
         <TextView android:id="@+id/custom_widget_edit" android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="✎" android:textSize="17sp" android:textColor="#FFBA85" android:importantForAccessibility="no"/>
+            android:text="✎" android:textSize="17sp" android:textColor="#A4D6E0" android:importantForAccessibility="no"/>
     </LinearLayout>
     <LinearLayout android:id="@+id/custom_widget_body" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:orientation="vertical"/>
     <TextView android:id="@+id/custom_widget_hint" android:layout_width="match_parent" android:layout_height="wrap_content"
         android:singleLine="true" android:ellipsize="end" android:fontFamily="sans-serif-condensed" android:textSize="10sp"
-        android:includeFontPadding="false" android:textColor="#BFBEB1" android:visibility="gone"/>
+        android:includeFontPadding="false" android:textColor="#BBCBD1" android:visibility="gone"/>
 </LinearLayout>
